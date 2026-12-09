@@ -23,11 +23,9 @@ El notebook tiene tres partes:
 
 ## Datos
 
-El archivo `fotos.csv` (63.597 partidos, 55 columnas) no está en el repositorio. Para correr el notebook:
+El archivo `fotos.csv` (63.597 partidos, 55 columnas) está en el repositorio en la carpeta data. Para correr el notebook:
 
 - **En Colab:** ejecutar la celda de subida (solo la primera vez) y el archivo queda en `MyDrive/surebets/fotos.csv`.
-- **Local:** poner el archivo en `data/fotos.csv`.
-
 ## Cómo correrlo
 
 ```bash
